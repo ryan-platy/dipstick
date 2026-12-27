@@ -1,0 +1,6 @@
+state.json
+cache.json
+__pycache__/
+*.bak
+build/
+.DS_Store
